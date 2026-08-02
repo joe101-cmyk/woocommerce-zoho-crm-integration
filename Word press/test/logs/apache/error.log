@@ -1,0 +1,17 @@
+[Sun Aug 02 19:12:24.910710 2026] [mpm_winnt:notice] [pid 8968:tid 720] AH00455: Apache/2.4.43 (Win32) mod_fcgid/2.3.9a configured -- resuming normal operations
+[Sun Aug 02 19:12:24.911716 2026] [mpm_winnt:notice] [pid 8968:tid 720] AH00456: Server built: Apr 21 2020 13:46:54
+[Sun Aug 02 19:12:24.911716 2026] [core:notice] [pid 8968:tid 720] AH00094: Command line: 'C:\\Users\\LOQ\\AppData\\Roaming\\Local\\lightning-services\\apache-2.4.43+11\\bin\\win32\\bin\\httpd.exe -d C:/Users/LOQ/AppData/Roaming/Local/lightning-services/apache-2.4.43+11/bin/win32 -D FOREGROUND -f C:\\Users\\LOQ\\AppData\\Roaming\\Local\\run\\QQLuKTU2z\\conf\\apache\\apache2.conf'
+[Sun Aug 02 19:12:24.923715 2026] [mpm_winnt:notice] [pid 8968:tid 720] AH00418: Parent: Created child process 17020
+[Sun Aug 02 19:12:25.419891 2026] [mpm_winnt:notice] [pid 17020:tid 752] AH00354: Child: Starting 64 worker threads.
+[Sun Aug 02 19:21:09.174881 2026] [core:warn] [pid 22252:tid 668] AH00098: pid file C:/Users/LOQ/AppData/Roaming/Local/run/QQLuKTU2z/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Sun Aug 02 19:21:09.176881 2026] [mpm_winnt:notice] [pid 22252:tid 668] AH00455: Apache/2.4.43 (Win32) mod_fcgid/2.3.9a configured -- resuming normal operations
+[Sun Aug 02 19:21:09.176881 2026] [mpm_winnt:notice] [pid 22252:tid 668] AH00456: Server built: Apr 21 2020 13:46:54
+[Sun Aug 02 19:21:09.176881 2026] [core:notice] [pid 22252:tid 668] AH00094: Command line: 'C:\\Users\\LOQ\\AppData\\Roaming\\Local\\lightning-services\\apache-2.4.43+11\\bin\\win32\\bin\\httpd.exe -d C:/Users/LOQ/AppData/Roaming/Local/lightning-services/apache-2.4.43+11/bin/win32 -D FOREGROUND -f C:\\Users\\LOQ\\AppData\\Roaming\\Local\\run\\QQLuKTU2z\\conf\\apache\\apache2.conf'
+[Sun Aug 02 19:21:09.192978 2026] [mpm_winnt:notice] [pid 22252:tid 668] AH00418: Parent: Created child process 11104
+[Sun Aug 02 19:21:09.730764 2026] [mpm_winnt:notice] [pid 11104:tid 764] AH00354: Child: Starting 64 worker threads.
+[Sun Aug 02 19:27:35.354765 2026] [core:warn] [pid 17112:tid 520] AH00098: pid file C:/Users/LOQ/AppData/Roaming/Local/run/QQLuKTU2z/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Sun Aug 02 19:27:35.357768 2026] [mpm_winnt:notice] [pid 17112:tid 520] AH00455: Apache/2.4.43 (Win32) mod_fcgid/2.3.9a configured -- resuming normal operations
+[Sun Aug 02 19:27:35.357768 2026] [mpm_winnt:notice] [pid 17112:tid 520] AH00456: Server built: Apr 21 2020 13:46:54
+[Sun Aug 02 19:27:35.357768 2026] [core:notice] [pid 17112:tid 520] AH00094: Command line: 'C:\\Users\\LOQ\\AppData\\Roaming\\Local\\lightning-services\\apache-2.4.43+11\\bin\\win32\\bin\\httpd.exe -d C:/Users/LOQ/AppData/Roaming/Local/lightning-services/apache-2.4.43+11/bin/win32 -D FOREGROUND -f C:\\Users\\LOQ\\AppData\\Roaming\\Local\\run\\QQLuKTU2z\\conf\\apache\\apache2.conf'
+[Sun Aug 02 19:27:35.368276 2026] [mpm_winnt:notice] [pid 17112:tid 520] AH00418: Parent: Created child process 24440
+[Sun Aug 02 19:27:35.948753 2026] [mpm_winnt:notice] [pid 24440:tid 748] AH00354: Child: Starting 64 worker threads.

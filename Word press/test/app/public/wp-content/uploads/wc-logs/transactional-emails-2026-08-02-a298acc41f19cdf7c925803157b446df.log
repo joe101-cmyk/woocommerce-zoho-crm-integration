@@ -1,0 +1,5 @@
+2026-08-02T17:45:36+00:00 INFO Email "admin_payment_gateway_enabled" sent CONTEXT: {"email_type":"admin_payment_gateway_enabled","status":"sent","recipient":"admin","WC_Gateway_BACS":null}
+2026-08-02T17:45:37+00:00 INFO Email "admin_payment_gateway_enabled" sent CONTEXT: {"email_type":"admin_payment_gateway_enabled","status":"sent","recipient":"admin","WC_Gateway_COD":null}
+2026-08-02T17:45:37+00:00 INFO Email "admin_payment_gateway_enabled" sent CONTEXT: {"email_type":"admin_payment_gateway_enabled","status":"sent","recipient":"admin","WC_Gateway_Cheque":null}
+2026-08-02T18:16:20+00:00 INFO Email "new_order" for order #2047 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"admin","order":2047}
+2026-08-02T18:16:20+00:00 INFO Email "customer_processing_order" for order #2047 sent CONTEXT: {"email_type":"customer_processing_order","status":"sent","recipient":"admin","order":2047}
