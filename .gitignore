@@ -13,6 +13,9 @@ coverage/
 .env.*
 !.env.example
 
+# WordPress configuration (contains credentials)
+Word press/test/app/public/wp-config.php
+
 # Logs / caches
 *.log
 .cache/
