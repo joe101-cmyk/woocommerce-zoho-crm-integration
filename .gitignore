@@ -1,0 +1,37 @@
+# Dependencies
+node_modules/
+package-lock.json.bak
+
+# Build output
+dist/
+build/
+out/
+coverage/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Logs / caches
+*.log
+.cache/
+.tmp/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+
+# Binaries
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Temporary
+*.temp
+*.bak
